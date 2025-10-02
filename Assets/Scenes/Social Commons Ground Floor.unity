@@ -2116,6 +2116,108 @@ MonoBehaviour:
       m_Flags: 0
     m_Reference: {fileID: 0}
   m_ButtonPressPoint: 0.5
+--- !u!1 &1808911024 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2835452789133530193, guid: 2d3d26a3bb8d72e4590b21298748aeca,
+    type: 3}
+  m_PrefabInstance: {fileID: 2577539302330430871}
+  m_PrefabAsset: {fileID: 0}
+--- !u!82 &1808911027
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1808911024}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 538b2fd8833d1404ea3699cc6eab727d, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1945578485
 GameObject:
   m_ObjectHideFlags: 0
@@ -2204,7 +2306,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 5145838148304285722, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_Name
       value: FadeCanvas
@@ -2217,13 +2318,11 @@ PrefabInstance:
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_Pivot.x
-      value: 0.5
-      objectReference: {fileID: 0}
+      value: 0.5      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_Pivot.y
-      value: 0.5
-      objectReference: {fileID: 0}
+      value: 0.5      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_AnchorMax.x
@@ -2247,13 +2346,11 @@ PrefabInstance:
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_SizeDelta.x
-      value: 892.4
-      objectReference: {fileID: 0}
+      value: 892.4      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_SizeDelta.y
-      value: 385.2
-      objectReference: {fileID: 0}
+      value: 385.2      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -2267,8 +2364,7 @@ PrefabInstance:
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 75
-      objectReference: {fileID: 0}
+      value: 75      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalRotation.w
@@ -2277,28 +2373,23 @@ PrefabInstance:
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
+      value: -0      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
+      value: -0      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
+      value: -0      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 446.2
-      objectReference: {fileID: 0}
+      value: 446.2      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 188.05
-      objectReference: {fileID: 0}
+      value: 188.05      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2427,8 +2518,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 2d3d26a3bb8d72e4590b21298748aeca, type: 3}
+    m_AddedComponents: []  m_SourcePrefab: {fileID: 100100000, guid: 2d3d26a3bb8d72e4590b21298748aeca, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

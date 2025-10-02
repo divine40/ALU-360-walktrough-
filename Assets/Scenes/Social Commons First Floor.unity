@@ -370,6 +370,16 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 330107200}
     m_Modifications:
+    - target: {fileID: 1056069447139413055, guid: 68a4ab62ed3e29040babc17462053359,
+        type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4497436734724379169, guid: 68a4ab62ed3e29040babc17462053359,
+        type: 3}
+      propertyPath: m_PresetInfoIsWorld
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5145838148304285722, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_Name
@@ -383,13 +393,11 @@ PrefabInstance:
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_Pivot.x
-      value: 0.5
-      objectReference: {fileID: 0}
+      value: 0.5      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_Pivot.y
-      value: 0.5
-      objectReference: {fileID: 0}
+      value: 0.5      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_AnchorMax.x
@@ -413,13 +421,11 @@ PrefabInstance:
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_SizeDelta.x
-      value: 892.4
-      objectReference: {fileID: 0}
+      value: 892.4      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_SizeDelta.y
-      value: 385.2
-      objectReference: {fileID: 0}
+      value: 385.2      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -433,8 +439,7 @@ PrefabInstance:
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 75
-      objectReference: {fileID: 0}
+      value: 75      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalRotation.w
@@ -443,28 +448,23 @@ PrefabInstance:
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
+      value: -0      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
+      value: -0      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
+      value: -0      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 446.2
-      objectReference: {fileID: 0}
+      value: 446.2      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 188.05
-      objectReference: {fileID: 0}
+      value: 188.05      objectReference: {fileID: 0}
     - target: {fileID: 8379664529549751409, guid: 68a4ab62ed3e29040babc17462053359,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2464,8 +2464,7 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 2d3d26a3bb8d72e4590b21298748aeca, type: 3}
---- !u!1660057539 &9223372036854775807
+  m_SourcePrefab: {fileID: 100100000, guid: 2d3d26a3bb8d72e4590b21298748aeca, type: 3}--- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
